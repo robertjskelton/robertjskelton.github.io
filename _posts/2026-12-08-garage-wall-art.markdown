@@ -28,3 +28,7 @@ Print each of your cars on glossy paper in color. Put them in frames. Decide how
 
 ![Art](/images/wallart/3.jpg)
 ![Art](/images/wallart/4.jpg)
+
+Final Result:
+
+![Art](/images/wallart/5.jpg)
